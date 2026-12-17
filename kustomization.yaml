@@ -3,5 +3,5 @@ resources:
   - service.yaml
 
 images:
-  - name: <DOCKERHUB_USERNAME>/argocd-image-demo
+  - name: arni005/argocd-image-demo
     newTag: v1.0.0

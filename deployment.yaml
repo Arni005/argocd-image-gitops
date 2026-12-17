@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: <DOCKERHUB_USERNAME>/argocd-image-demo:v1.0.0
+          image: arni005/argocd-image-demo:v1.0.0
           ports:
             - containerPort: 80
