@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: image-update-demo
+  namespace: image-update-demo
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: image-update-demo
+  template:
+    metadata:
+      labels:
+        app: image-update-demo
+    spec:
+      containers:
+        - name: nginx
+          image: <DOCKERHUB_USERNAME>/argocd-image-demo:v1.0.0
+          ports:
+            - containerPort: 80
